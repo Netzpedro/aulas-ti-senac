@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: arial;
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color:rgb(75, 0, 0);
+}
+
+header{
+    background-color:#0d6efd;
+    color: white;
+    padding: 20px;
+}
+
+h1{
+    color:rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: xx-large;
+}
+    
+nav {
+    color: yellow;
+}
+
+
+a {
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+header hr {
+    border: none;
+    height: 1px;
+    background-color: #ffffff;
+    margin: 20px 0;
+}
+hr {
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+    margin: 40px 0;
+}
+h2 {
+    color: #0d6efd;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: xx-large;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #0d6efd;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 10px
+}
+
+p{
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+footer{
+    font-size: small;
+    margin-top: 80px;
+    padding: 20px;
+}
+
+button{
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d6efd;
+    box-shadow: 0px 0px 10px rgb(0, 238, 255);
+}
+
+div.center {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.card {
+    background-color: rgb(0, 113, 151);
+    border: 10px solid #ffffff;
+    border-radius: 100px;
+    padding: 20px;
+    margin: 10px;
+    margin-top: 20px;
+    width: 300px;
+    text-align: center;
+}
+
+.card:hover {
+    box-shadow: darkblue 0px 0px 10px;
+    background-color:rgb(0, 113, 151);
+    border-color: #092677;
+}
+
+footer{
+    color: #092677;
+    font-family: initial;
+    font-size: medium;
+}
+
+html {
+    cursor: smooth;
+}
+
+
+
+
+
